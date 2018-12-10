@@ -14,6 +14,7 @@ The lag went from 300ms to under 4 ms. Current symphony python api does not have
 Clone this and you should have it working right out of the box. But you do need a couple of things is you want it to work as is
 1. A redis server
 2. A working Symphony agent
+3. The sender and listener talk to backend via files. The files are in /tmp(configurable in symphony_config.py). You will need a way to create and read files for this to work right our. Alternatively, you can use your own way to communicate (sockets, IPC)
 
 
 
