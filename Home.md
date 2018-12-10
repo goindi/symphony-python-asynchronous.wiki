@@ -1,4 +1,4 @@
-## What is it?
+## What is it?:
 
 Implementation of Symphony REST API in Python using asynchronous calls. 
 
@@ -10,11 +10,14 @@ The way out of this was - multi-threading or redoing everything in nodejs. I did
 
 The lag went from 300ms to under 4 ms. Current symphony python api does not have this feature so hopefully this can help.
 
-## How can I use this
+## How can I use this:
 Clone this and you should have it working right out of the box. But you do need a couple of things is you want it to work as is
 1. A redis server
 2. A working Symphony agent
 3. The sender and listener talk to backend via files. The files are in /tmp(configurable in symphony_config.py). You will need a way to create and read files for this to work right our. Alternatively, you can use your own way to communicate (sockets, IPC)
+
+## How to test:
+Use test_sending.py to see how fast this is. 
 
 
 
